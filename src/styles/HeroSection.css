@@ -1,235 +1,74 @@
-.hero-container {
-  height: 100vh;
-  margin: 80px auto;
-  padding: 20px;
-   font-family: "Protest Riot", sans-serif;
-}
-
-.grid-parent {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  grid-template-rows: repeat(5, 1fr);
-  gap: 12px;
-  height: 90vh;
-  max-height: 800px;
-  min-height: 600px;
-}
-
-.chef-card {
-  grid-column: 1 / span 2;
-  grid-row: 1 / span 3;
-  background: linear-gradient(135deg, #ff6b6b,#ED775A);
-  border-radius: 30px;
-  padding: 25px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  color: white;
-  text-align: center;
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease;
-}
-
-.chef-card:hover {
-  transform: translateY(-5px);
-}
-
-.chef-card h3 {
-  font-size: 2rem;
-  margin-bottom: 10px;
-  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
-}
-
-.chef-card p {
-  font-size: 1.1rem;
-  margin-bottom: 20px;
-  font-weight: 300;
-  color: rgb(237, 236, 236);
-
-}
-
-.image-container {
-  width: 85%;
-  height:3000px;
-  overflow: hidden;
-  border-radius: 20px;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-}
-
-.cook-image {
-  width: 100%;
-  height: 100%;
-  background-image:url('../assets/cooker.png');
-  background-size: cover;
-  background-position: center;
-  transition: transform 0.5s ease;
-}
-
-.cook-image:hover {
-  transform: scale(1.05);
-}
-
-.yummy-card {
-  grid-column: 1 / span 2;
-  grid-row: 4 / span 1;
-  background: linear-gradient(135deg, #ff613d,#ba332c);
-  border-radius: 30px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  color: white;
-  text-align: center;
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease;
-}
-
-.yummy-card:hover {
-  transform: translateY(-5px);
-}
-
-.yummy-card h3 {
-  font-size: 2rem;
-  margin-bottom: 15px;
-  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
-}
-
-.yummy-card p {
-  font-size: 1.1rem;
-  font-weight: 300;
-  max-width: 80%;
-  color: rgb(237, 236, 236);
-
-}
-
-.div3 {
-  grid-column: 3 / span 3;
-  grid-row: 1 / span 4;
-  background: linear-gradient(135deg, #ff8e53, #ff6b6b);
-  border-radius: 30px;
-  padding: 30px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: white;
+.hero-section {
   position: relative;
-  overflow: hidden;
-  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
-}
-
-.hero-image-container {
-  position: absolute;
-  top: 50%;       
-  left: 50%;       
-  transform: translate(-50%, -50%);
-  z-index: 1;
-  width: 100%;     
+  width: 100%;
+  min-height: 500px;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
+  background: linear-gradient(rgba(255,100,0,0.5), rgba(255,50,0,0.5)), url('../assets/hero-food.jpg') center/cover no-repeat;
+  color: #fff;
 }
 
+.hero-overlay {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 20px;
+}
 
+.hero-content {
+  flex: 1 1 500px;
+}
 
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #ff4500;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.hero-btn {
+  padding: 12px 25px;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #ff4500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: #e03e00;
+}
 
 .hero-image {
-  width:80%;
-  height: 120%;
-  max-height:450px;
-  object-fit: cover;
-  border-radius: 20px;
-  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
-  z-index: 2;
-  position: relative;
+  flex: 1 1 400px;
+  text-align: center;
 }
 
-.behind-image {
-  position: absolute;
-  font-size: 7rem;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-  letter-spacing: 1px;
-  z-index: 1;
-  margin: 0;
-  top: 25%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  opacity: 0.8;
- width: 100%;
- text-align: center;
- color: #fff !important;
- }
+.hero-image img {
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
 
-
-
-
+/* Responsive */
 @media (max-width: 768px) {
-  .hero-container {
-    margin:80px auto;
-    padding: 10px;
+  .hero-overlay {
+    flex-direction: column;
+    text-align: center;
   }
 
-  .grid-parent {
-    display: flex;
-    flex-direction:column-reverse;
-    gap: 15px;
-    height: auto;
+  .hero-content {
+    margin-bottom: 20px;
   }
-
-  
-  .yummy-card{
-    grid-column: auto;
-    grid-row: auto;
-    width: 100%;
-    padding: 15px;
-    border-radius: 20px;
-  }
- 
-  .div3 {
-    min-height: 300px;
-    padding: 20px;
-  }
-
-  .hero-image-container {
-    position: relative; 
-    top: auto;
-    left: auto;
-    transform: none;
-  }
-
-  .hero-image {
-    width: 100%;
-    max-height: 250px;
-  }
-
-
-  .chef-card h3,
-  .yummy-card h3,
-  .div3 h3 {
-    font-size: 1.5rem;
-  }
-
-  .chef-card p,
-  .yummy-card p,
-  .div3 p {
-    font-size: 0.9rem;
-  }
-
-  .image-container,
-  .hero-image-container {
-    width: 100%;
-    height: auto;
-  }
-
-  .hero-image {
-    width: 100%;
-    max-height: 250px;
-  }
-
-  .behind-image {
-    font-size: 3rem;
-    top: 15%;
-  }
-
 }

@@ -23,7 +23,7 @@ const Navbar = () => {
     <nav className="navbar navbar-expand-lg custom-navbar fixed-top">
       <Link className="navbar-brand d-flex align-items-center" to="/">
         <img src={logo_icon} alt="logo" className="logo-img" />
-        <span className="brand-text" >Foodly_App</span>
+        <span className="brand-text" >Food</span>
       </Link>
 
       <button

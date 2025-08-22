@@ -11,13 +11,10 @@ import Services from './componants/Services';
 import WhyUs from './componants/WhyUs';
 import Gallery from './componants/Gallery';
 import Footer from './componants/Footer';
-import Restaurants from './componants/Restaurants';
 import ListRestaurants from './componants/ListRestaurants';
-import WhatsappButton from './componants/WhatsappButton';
 import MenuHeroRestaurant from './componants/MenuHeroRestaurant';
 import MenuRestaurant from './componants/MenuRestaurant';
 import StartFromTheTop from './componants/StartFromTheTop';
-import DeliverySection from './componants/DeliverySection';
 const App = () => {
 
 
@@ -28,12 +25,11 @@ const App = () => {
   <Router basename="/FoodlyApp">
   <StartFromTheTop />
      <Navbar />
-   <WhatsappButton />
+   
      <Routes>
       <Route path='/' element={
         <>
          <HeroSection />
-         <DeliverySection />
          <Services />
          <WhyUs />
          <Gallery />
@@ -43,8 +39,7 @@ const App = () => {
 
         <Route path='/restaurants' element={
           <>
-          <Restaurants />
-          <ListRestaurants />
+          <MenuHeroRestaurant />
           
           </>
           
@@ -52,7 +47,7 @@ const App = () => {
 
           <Route path='/menu/:restaurantsId' element={
             <>
-            <MenuHeroRestaurant />
+           <ListRestaurants />
             <MenuRestaurant />
             </>
             

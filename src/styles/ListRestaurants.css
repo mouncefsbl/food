@@ -1,178 +1,122 @@
+/* ListRestaurants.css */
 
 .restaurant-list-container {
+  padding: 50px 20px;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 20px;
-  font-family:"Protest Riot", sans-serif;
-  color: #333;
+  font-family: 'Protest Riot', sans-serif;
 }
 
 .page-title {
-  font-size:50px;
-  font-weight: 700;
-  margin-bottom: 2rem;
   text-align: center;
-  color: #2c3e50;
+  font-size: 2rem;
+  color: #b30000;
+  margin-bottom: 40px;
 }
-
 
 .restaurants-grid {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap:15px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
 }
 
 .restaurant-card {
-  background: white;
+  background: #fff;
   border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
   overflow: hidden;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .restaurant-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
 }
 
 .restaurant-image-container {
   position: relative;
-  height: 200px;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
 }
 
 .restaurant-image {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.5s ease;
-}
-
-.restaurant-card:hover .restaurant-image {
-  transform: scale(1.05);
 }
 
 .restaurant-status {
   position: absolute;
-  top: 12px;
-  right: 12px;
-  background:orange;
+  top: 10px;
+  left: 10px;
+  background: rgba(179,0,0,0.8);
+  color: #fff;
   padding: 5px 10px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: 600;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: bold;
 }
 
 .restaurant-content {
-  padding: 15px;
+  padding: 15px 20px;
 }
 
 .restaurant-name {
-  font-size:25px;
-  font-weight: 700;
-  margin: 0 0 10px 0;
-  color: #2c3e50;
-  line-height: 1.3;
+  font-size: 1.2rem;
+  color: #b30000;
+  margin-bottom: 8px;
 }
 
 .restaurant-rating {
-  display: flex;
-  align-items: center;
-  margin-bottom: 15px;
-  flex-wrap: wrap;
-  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 10px;
 }
 
 .rating-stars {
-  color: #f39c12;
-  font-size: 1rem;
-}
-
-.rating-value {
-  font-weight: 700;
-  color: #2c3e50;
-}
-
-.review-count {
-  color: #7f8c8d;
-  font-size: 0.9rem;
+  color: #f4c150; /* couleur étoiles */
+  margin-right: 5px;
 }
 
 .cuisine-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 1.5rem;
+  margin-bottom: 15px;
 }
 
 .cuisine-tag {
-  background: #f8f9fa;
-  color: #6c757d;
-  padding: 0.35rem 0.75rem;
+  display: inline-block;
+  background: #f2f2f2;
+  color: #333;
+  padding: 4px 10px;
+  margin: 3px 3px 0 0;
   border-radius: 20px;
   font-size: 0.8rem;
-  font-weight: 500;
 }
 
 .restaurant-actions {
-  display: flex;
-  justify-content: flex-end;
+  text-align: center;
 }
 
 .menu-button {
-  background: #e74c3c;
-  color: white;
-  text-decoration: none;
-  padding: 0.6rem 1.25rem;
-  border-radius: 6px;
-  font-weight: 600;
-  font-size: 0.9rem;
-  transition: background 0.2s ease;
   display: inline-block;
+  background: #b30000;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s;
 }
 
 .menu-button:hover {
-  background: #c0392b;
+  background: #ff1a1a;
 }
 
-
+/* Responsive */
 @media (max-width: 768px) {
-  .restaurant-list-container {
-    padding: 15px;
-  }
-
-  .page-title {
-    font-size: 2rem;
-    margin-bottom: 1.5rem;
-  }
-
-  .restaurants-grid {
-    grid-template-columns: 1fr;
-    gap: 15px;
-  }
-
-  .restaurant-card {
-    width: 100%;
-  }
-
   .restaurant-image-container {
-    height: 180px; 
+    height: 150px;
   }
-
-  .restaurant-name {
-    font-size: 1.3rem;
-  }
-
-  .restaurant-rating {
-    gap: 0.3rem;
-  }
-
-  .cuisine-tag {
-    font-size: 0.75rem;
-    padding: 0.25rem 0.5rem;
-  }
-
-  .menu-button {
-    font-size: 0.85rem;
-    padding: 0.5rem 1rem;
+  .page-title {
+    font-size: 1.7rem;
   }
 }
